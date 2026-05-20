@@ -91,10 +91,10 @@ public class GridManager : MonoBehaviour
     // Для теста — спавним пару тайлов
     private void Start()
     {
-        SpawnTile(0, 0, 2, 0.5f);
+        SpawnTile(0, 0, 4, 0.5f);
         SpawnTile(2, 0, 2, 0.5f);   // правый нижний угол
-        SpawnTile(0, 3, 2, 0.5f);   // левый верхний угол
-        SpawnTile(3, 3, 2, 0.5f);  // правый верхний угол
+        //SpawnTile(0, 3, 2, 0.5f);   // левый верхний угол
+        //SpawnTile(3, 3, 2, 0.5f);  // правый верхний угол
 }
 
 
@@ -300,7 +300,39 @@ public class GridManager : MonoBehaviour
         gameManager.ApplyDamage(Random.Range(10, 50), Random.Range(0, gridSize), Random.Range(0, gridSize));
 
         // Спавним новую двойку
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
         SpawnNewRandomTile();
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
         // Проверка победы: если есть тайл со значением >= 2048
         for (int x = 0; x < gridSize; x++)

@@ -57,6 +57,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 3033111035142801719}
     m_Modifications:
+    - target: {fileID: 5182543578764204184, guid: e03f5f925ac4591418fadc2bd42ff771, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6135802304396022480, guid: e03f5f925ac4591418fadc2bd42ff771, type: 3}
       propertyPath: m_Name
       value: Cannon1024
@@ -99,6 +103,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6804216671897389162, guid: e03f5f925ac4591418fadc2bd42ff771, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8051436616485439233, guid: e03f5f925ac4591418fadc2bd42ff771, type: 3}
+      propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []

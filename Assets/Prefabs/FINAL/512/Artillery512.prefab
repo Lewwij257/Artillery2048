@@ -57,6 +57,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8912636100781987133}
     m_Modifications:
+    - target: {fileID: 308577460977432475, guid: e106eddca3431ad4f96a6ee5e7e8824a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3651324010947662111, guid: e106eddca3431ad4f96a6ee5e7e8824a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8227105376055056294, guid: e106eddca3431ad4f96a6ee5e7e8824a, type: 3}
       propertyPath: m_Name
       value: Cannon512

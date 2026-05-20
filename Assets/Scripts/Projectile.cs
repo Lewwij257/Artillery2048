@@ -14,6 +14,8 @@ public class Projectile : MonoBehaviour
     private Vector3 explosionStartPosition;
     private bool isExplosionActive = false;
 
+    
+
     private void Start()
     {
         startPosition = transform.parent.position;
@@ -91,6 +93,8 @@ public class Projectile : MonoBehaviour
 
         // Движение вперёд
         transform.Translate(transform.forward * speed * Time.deltaTime, Space.World);
+
+
     }
 
     private void OnTriggerEnter(Collider other)
@@ -107,6 +111,7 @@ public class Projectile : MonoBehaviour
         }
         else if (other.CompareTag("Tile"))
         {
+            isFlying = false;
             var cannonScript = GetComponentInParent<Cannon>();
             if (cannonScript != null && cannonScript.explosionEffect != null)
             {
@@ -122,6 +127,8 @@ public class Projectile : MonoBehaviour
     {
         yield return new WaitForSeconds(2f);
 
+
+
         var cannonScript = GetComponentInParent<Cannon>();
         if (cannonScript != null && cannonScript.explosionEffect != null)
         {
@@ -131,4 +138,6 @@ public class Projectile : MonoBehaviour
 
         isExplosionActive = false;
     }
+
+
 }

@@ -69,6 +69,14 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: 1.733
       objectReference: {fileID: 0}
+    - target: {fileID: 1189168867690696321, guid: 9cd235628ccd2844192b466cbf2770dc, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2556709259284975224, guid: 9cd235628ccd2844192b466cbf2770dc, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7303618439522085510, guid: 9cd235628ccd2844192b466cbf2770dc, type: 3}
       propertyPath: m_Name
       value: Cannon32
